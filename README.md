@@ -1,5 +1,3 @@
-# bitcoin-flagship-south-africa-2026.
-Bitcoin Flagship is a Multifaceted Grassroot BTC Community Develop Project. Discovered through South Africa, with a strong base/pull from Randfontein, tn the west rand.
 # Bitcoin Flagship South Africa 2026
 ### Learn • Earn • Enjoy — Randfontein, West Rand
 
