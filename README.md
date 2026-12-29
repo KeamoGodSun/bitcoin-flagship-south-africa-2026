@@ -1,6 +1,6 @@
-# Bitcoin Flagship
+# Bitcoin Flagship South Africa 2026
 
-**Learn • Earn • Enjoy — Own the Piece of the Build.**
+**Learn • Earn • Enjoy — Randfontein, West Rand**
 
 `HOUSE = pitch (House Randfontein) | CENTRE = learn (AuB Labs Development Centre) | STREET = spend (B.A.S.E Systems Street)`
 
@@ -11,33 +11,33 @@ Bitcoin Flagship is a multifaceted, grassroots Bitcoin community development pro
 ## Core Architecture: The 3 Pillars
 
 ### 1. LEARN — Education & Practical Tech (`CENTRE = learn`)
-Anchored at **AuB Labs Development Centre** (`House Randfontein`) under a **QCTO Layer 1** aligned standard:
-1. **AuB Labs Development Centre** — Practical technical training and community labs (`House Randfontein`).
-2. **Coding** — Software development, open-source tooling, and digital literacy.
-3. **Robotics** — Hands-on hardware engineering and automation.
-4. **Droning** — Drone operations, mapping, and applied aerial tech.
-5. **Mining + Electricity** — Bitcoin mining fundamentals, energy load management, and power infrastructure.
-6. **Au Economics** — Sound money, scarcity, and long-term savings principles.
-7. **Financial Literacy** — Budgeting, saving, ledgering, vouchers, and proof-of-reserves discipline.
+Delivered at **AuB Labs Development Centre** (`House Randfontein`) aligned to a **QCTO Layer 1** standard:
+1. **AuB Labs Development Centre** (`House Randfontein`)
+2. **Coding**
+3. **Robotics**
+4. **Droning**
+5. **Mining + Electricity**
+6. **Au Economics** (Sound Money • Scarcity • Savings)
+7. **Financial Literacy** (Budget • Save • Ledger • Voucher • Proof)
 
-### 2. EARN — Circular Economy & Infrastructure (`STREET = spend`)
+### 2. EARN — Circular Economy & Local Commerce (`STREET = spend`)
 *Spend it. Grow it. Keep it local.*
-1. **B.A.S.E Systems Street** — Physical street-level commerce and local Bitcoin circular economy hub.
-2. **Market Merchants** — Everyday retail and informal traders accepting Bitcoin.
-3. **Sunsats** — Solar-powered Bitcoin mining farms and clean energy generation.
-4. **Lodges & Resorts** — Hospitality and tourism properties integrated into the local Bitcoin economy.
-5. **Reserves** — Essential community reserves covering food, energy, and hygiene.
-6. **Vouchers** — Accessible local payment and onboarding vouchers.
-7. **Tickets** — Event, workshop, and venue access ticketing.
+1. **B.A.S.E Systems Street**
+2. **Market Merchants**
+3. **Sunsats** (Solar Mining Farms)
+4. **Lodges & Resorts**
+5. **Reserves** (Food • Energy • Hygiene)
+6. **Vouchers**
+7. **Tickets**
 
 ### 3. ENJOY — Culture, Media & Visibility (`HOUSE = pitch`)
 *Come for learning. Stay for life.*
-1. **Tours & Roadtrips** — Guided community tours, regional activations, and site visits.
-2. **Expos** — Public exhibitions, product showcases, and live demonstrations.
-3. **Media & Doccie** — Documentary storytelling, video production, and grassroots reporting.
-4. **Hospitality Venues** — Community gathering spaces and partner venues.
-5. **Digital Billboards & Signage** — Digital and physical out-of-home displays providing rotating ad space and exposure across different project fields while generating additional commercial and partner revenue.
-6. **Good People. Great Stories.** — Culture, community events, and shared progress.
+1. **Tours & Roadtrips**
+2. **Expos**
+3. **Media & Doccie**
+4. **Hospitality Venues**
+5. **Digital Billboards & Signage** — Digital and physical display placements across Randfontein, the West Rand, and partner routes that showcase different project fields, promote local merchants, and create an additional revenue stream through rotating commercial and partner ads.
+6. **Good People. Great Stories.**
 
 ---
 
@@ -54,4 +54,5 @@ Anchored at **AuB Labs Development Centre** (`House Randfontein`) under a **QCTO
 * **Location:** Randfontein, West Rand, South Africa (`@ AuB Labs • House Randfontein • B.A.S.E Systems Street`)
 * **Website:** `bitcoinflagship.com`
 * **Verification:** Full resume and merchant references available on request.
+
 
